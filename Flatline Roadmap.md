@@ -86,3 +86,12 @@ Both ideas use a clean-input envelope follower driving a gain element. Where the
   - **Headroom:** slightly more output swing on 9 V.
 - **Cost:** OPA2134UA ≈ $2 plus JLC's extended-part fee; TL072 is a basic part at ≈ $0.10.
 - **Choice:** OPA2134 for U1 (audio), TL072 for U2 (side chain), as drawn. They're pin-compatible, so A/B them in a socket on the breadboard.
+
+
+## Ideas from Stompboxology / Stomp Box Cookbook (2026-10-25)
+
+Full notes and sources: `../Stompboxology Ideas.md` (index + deep dives). Ideas only (the books' circuits are for personal use).
+
+- **Squeeze-O-Matic II** (Cookbook #35): auto-variable attack and decay, soft-knee compression, frequency-contoured level detector ("smooth-sounding"). **Sustain-O-Matic I / II** (#1, #38): LDR downward + upward sustain with independent controls. Read before a v2.
+- **Auto-variable decay** (two caps + two diodes) for low ripple with fast release.
+- **Burst-O-Matic** (Cookbook #33): a tone-burst generator for testing attack / release on the bench.
