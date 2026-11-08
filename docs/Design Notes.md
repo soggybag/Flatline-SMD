@@ -40,3 +40,8 @@ Based on your Flatline v2 (OPA2134, Atomium mods; Eagle `Flatline-v2.sch`), rebu
   - The header is bottom centre.
 - **Routing:** autorouted (17 vias), with GND pours on both layers.
 - **Checks:** DRC 0 / 0, parity 0.
+
+
+- Sounding pretty good needs a compressor expert to test it out. 
+- Next version should mount jacks and power. 
+- 

@@ -35,7 +35,7 @@ SMD parts are assembled by JLCPCB; the panel parts are hand-soldered on the back
 - **Vactrol (U3):** Xvive VTL5C3, or a DIY LED + LDR in heat-shrink. It stands vertically between RELEASE and BLEND.
 - **Release caps:** C8/C9 are 220 µF DMBJ (C970695), with `FT Rotation Offset 180` so JLC places them the right way round.
 
-Design notes: [docs/Design Notes.md](docs/Design%20Notes.md). Schematic: [docs/Flatline_schematic.pdf](docs/Flatline_schematic.pdf).
+Design notes: [docs/Design Notes.md](docs/Design%20Notes.md). Bring-up: [docs/Test Procedure.md](docs/Test%20Procedure.md). Schematic: [docs/Flatline_schematic.pdf](docs/Flatline_schematic.pdf).
 
 ## Status
 
